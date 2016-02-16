@@ -1,7 +1,11 @@
 # How to make a house layout in blender
 - Make a plane (shift-A brings up the create menu)
+- resize the house by using the blue arrow with the square on the end of it (next to the word global at the bottom) and dragging the individual axes
+- press numpad 7 to enter top down view, this makes layout generation easier
 - Press tab to enter edit mode
 - Press subdivide a load of times to create a 'matrix'
 - press a to deselect the array
-- highlight multiple regions by shift clicking, this is the layout you want (remember to include doors)
+- click the "face select" button to the right of the word global at the bottom
+- highlight multiple regions by shift clicking, this is the layout you want (remember to include doors and outer edges)
+- pressing numpad 2 a few times will give you a better 3d view of the layout before you extrude
 - press e to extrude the layout to the desired height
